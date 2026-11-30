@@ -1,0 +1,71 @@
+[0.5s] SPEAKER_00: Hi, come on in. Have a seat wherever's comfortable. And who's this?
+[4.1s] SPEAKER_01: This is Oisín. Say hi, Oisín. He might not, he's a bit wary of new rooms.
+[8.6s] SPEAKER_02: ...
+[9.9s] SPEAKER_00: That's no problem at all. Oisín, there's a box of fidget bits on that shelf if you want them. So, I'm Dr. Byrne. Are you mum?
+[17.3s] SPEAKER_01: Yeah, I'm Aoife. Aoife Kelly.
+[19.8s] SPEAKER_00: Grand. And just to confirm his details, Oisín Kelly, date of birth?
+[23.5s] SPEAKER_01: Fourteenth of March, 2019. So he's seven.
+[27.2s] SPEAKER_00: And you're still at the same address?
+[29.6s] SPEAKER_01: No, actually, we moved in the summer. It's 22 Ashfield Grove, Clonsilla. Eircode D15 K7X2.
+[37.0s] SPEAKER_00: Let me just update that. D15... K7X2. Perfect. And is your number the best contact?
+[43.4s] SPEAKER_01: Yeah, 087 555 3192.
+[47.1s] SPEAKER_00: Lovely. So what's brought you in today?
+[50.3s] SPEAKER_01: It's his stomach. He's been, I think he's in pain, but he doesn't really tell me. It's more that I can see it.
+[57.8s] SPEAKER_00: Okay. What are you seeing?
+[60.2s] SPEAKER_01: He holds his tummy, kind of presses into it with both hands. And he's rocking a lot more than usual. He does rock anyway, but this is different, it's faster and he won't stop when I try to redirect him.
+[73.5s] SPEAKER_00: That's really useful. You know his baseline, so if the rocking's changed, that tells me something. When did you first notice it?
+[80.9s] SPEAKER_01: About three weeks ago? Maybe a bit more. It was around when the clocks went back, because his sleep went funny around then too.
+[89.2s] SPEAKER_00: We'll come back to sleep. Is it constant, or does it come and go?
+[93.6s] SPEAKER_01: Comes and goes. It's worst in the evenings, after school. Mornings he's mostly fine.
+[99.8s] SPEAKER_00: And how bad would you say it gets? If you had to guess, out of ten?
+[104.5s] SPEAKER_01: God, that's hard. Some evenings maybe a six or seven? He was crying on Thursday and he never cries over physical stuff. He fell off the trampoline last year and broke his wrist and barely made a sound.
+[117.3s] SPEAKER_00: So his pain threshold presents quite high, which means a six or seven from him could be significant. Oisín, can you show me where it hurts?
+[125.6s] SPEAKER_02: No.
+[126.9s] SPEAKER_01: He won't point, he finds that kind of question too much. But it's here, low down, the left side mostly.
+[133.4s] SPEAKER_00: Okay. Does it look like a sharp pain, or more of a dull ache? I know you're reading it from him.
+[139.8s] SPEAKER_01: Crampy, I think. It builds up, he goes stiff, then it eases off. Like waves.
+[146.2s] SPEAKER_00: Anything that helps it?
+[148.5s] SPEAKER_01: His weighted blanket. And if I put a hot water bottle on his tummy he'll let me, which is new, he doesn't usually like things touching him. And lying on his side on the floor.
+[160.1s] SPEAKER_00: And anything that makes it worse?
+[162.7s] SPEAKER_01: Eating, sometimes. Not straight away, maybe an hour after dinner. And the school days are worse than weekends, but I don't know if that's the food or the school.
+[173.0s] SPEAKER_00: Good question, actually. What's he eating at the moment?
+[176.4s] SPEAKER_01: Very little variety. It's chicken nuggets, plain pasta, toast, yogurt, the same brand of crackers. He'll eat apples if they're cut a certain way. That's about it. And lately he's been refusing dinner a lot.
+[191.8s] SPEAKER_00: And drinks? Water?
+[193.7s] SPEAKER_01: Milk mostly. Loads of milk. Water only if it's in his blue cup.
+[198.9s] SPEAKER_00: How about toileting? Is he toilet trained?
+[202.0s] SPEAKER_01: During the day, yeah, since about five. Nights he still has a pull-up. But he's been... going less. He's holding it, I think. He won't use the toilets in school at all, the hand dryers are too loud.
+[216.4s] SPEAKER_00: How often is he going for a poo at the moment, roughly?
+[220.1s] SPEAKER_01: Maybe twice a week? It used to be most days.
+[224.3s] SPEAKER_00: Okay, that's a real lead. Withholding, low fibre, lots of milk, that combination often ends up as constipation, and crampy lower-left pain fits. I'll examine him in a minute if he'll let me. Any other diagnoses besides autism?
+[238.6s] SPEAKER_01: He was diagnosed autistic at three and a half. And they're looking at ADHD, he's on the waiting list for CAMHS.
+[245.9s] SPEAKER_00: Any medications?
+[247.7s] SPEAKER_01: Just melatonin, two milligrams at night. And Calpol now and then for this, but it doesn't seem to do much.
+[255.2s] SPEAKER_00: Allergies?
+[256.8s] SPEAKER_01: Penicillin. He got a rash when he was a baby. Nothing food-wise that we know of.
+[262.3s] SPEAKER_00: And any operations?
+[264.0s] SPEAKER_01: Just grommets when he was two.
+[266.7s] SPEAKER_02: Mam. Mam. The light.
+[269.1s] SPEAKER_01: The light's buzzing for him. Can we, is it okay to turn the overhead off?
+[273.4s] SPEAKER_00: Of course, the lamp's fine. There you go, Oisín. Is that better?
+[278.2s] SPEAKER_02: Yeah.
+[279.5s] SPEAKER_00: Is that the kind of thing that sets him off? Lights, noise?
+[283.3s] SPEAKER_01: Buzzing lights, hand dryers, crowds. And changes to routine, that's the big one. If the bus is late his whole day's gone. He'll shut down or he'll hit his head off things.
+[294.8s] SPEAKER_00: And when he's regulating himself, what does that look like?
+[298.6s] SPEAKER_01: Hand-flapping, the rocking, he hums. He's got a chewy necklace. And he lines up his trains, that calms him a lot.
+[307.0s] SPEAKER_00: You mentioned he doesn't say when he's sore. What are his other signals that something's wrong?
+[312.4s] SPEAKER_01: He goes really quiet. He stops eye contact completely, he usually gives me a bit. He'll put his hood up indoors. And he walks on his toes more. That one I've learned means he's not right.
+[325.1s] SPEAKER_00: That's really helpful. I'll put that in his notes so whoever sees him next has it. How's school otherwise, socially?
+[331.8s] SPEAKER_01: Mixed. He has an SNA, which helps. But there's a new boy in his class who's quite loud, and Oisín's been coming home very wound up. And the yard is hard. He mostly stays at the wall.
+[344.5s] SPEAKER_00: So there's a fair bit of stress around school right now, which can make the gut worse too. Now, sleep. You said it went off around three weeks ago.
+[352.9s] SPEAKER_01: He usually goes down around eight with the melatonin and sleeps till six. Now he's waking at two or three and he's up for an hour or two. I'd say he's getting maybe seven hours, broken.
+[365.0s] SPEAKER_00: Does he seem sore when he wakes?
+[367.4s] SPEAKER_01: Sometimes he's holding his tummy, yeah.
+[370.1s] SPEAKER_00: Last few things. How is he physically, the motor side? Running, climbing, writing?
+[375.6s] SPEAKER_01: Gross motor's grand, he's a great climber. Fine motor is behind. He can't do buttons yet and his handwriting's hard to read. OT says he's improving.
+[384.9s] SPEAKER_00: Okay. And I'd like to get his height and weight. Oisín, would you stand on this for me? It doesn't beep, I promise.
+[391.7s] SPEAKER_02: ...No beep?
+[393.4s] SPEAKER_00: No beep. Good man. That's 24 kilos. And height... 122 centimetres. Lovely, both right where they should be.
+[402.6s] SPEAKER_01: Oh good, I was worried with how little he's been eating.
+[406.3s] SPEAKER_00: Weight's holding, that's reassuring. Right, I'd like to have a gentle feel of his tummy. Would he do better lying on the couch, or on the floor on his side like at home?
+[415.0s] SPEAKER_01: Floor, honestly. With his blanket if that's okay.
+[418.7s] SPEAKER_00: Absolutely. We'll do it his way.
