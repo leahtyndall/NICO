@@ -1,0 +1,200 @@
+name:
+
+catagories:
+    patientInfo: Child information
+    guardianInfo: Guardian information & contact details
+    medicalHist: Medical history
+    behaviour: Childs presentation, communication style, stims
+    development: Childs daily life & development milestones
+    symptoms: Reason for visit & details
+
+fields:
+
+#---------- PATIENT INFO ---------------------------------------
+  - key: first_name
+    label: First name
+    group: patientInfo
+    hint: Childs first name
+
+  - key: last_name
+    label: Last Name
+    group: patientInfo
+    hint: Childs last name
+
+  - key: gender
+    label: Gender
+    group: patientInfo
+    hint: The childs gender
+
+  - key: dob
+    label: DOB
+    group: patientInfo
+    hint: The childs date of birth
+
+  - key: address	
+    label: Address
+    group: patientInfo
+    hint: Address without eircode
+
+  - key: eircode	
+    label: Eircode
+    group: patientInfo
+    hint: Irish postcode in the format: D15 K7X2
+
+  - key: weight
+    label: Weight
+    group: patientInfo
+    hint: Childs weight in kg
+
+  - key: height
+    label: Height
+    group: patientInfo
+    hint: Childs height in cm
+
+#---------- GUARDIAN INFO --------------------------------------
+  - key: guardian_name
+    label: Guardian name
+    group: guardianInfo
+    hint: Full name of parent/guardian
+
+  - key: relationship
+    label: Relationship
+    group: guardianInfo
+    hint: The guardians relationship to the child (e.g. Mother/father/step parent/...)
+
+  - key: phone
+    label: Phone
+    group: guardianInfo
+    hint: Guardians mobile phone number
+
+  - key: email
+    label: Email
+    group: guardianInfo
+    hint: Guardians email 
+
+#---------- MEDICAL HISTORY ------------------------------------
+  - key: diagnoses
+    label: Diagnoses
+    group: medical
+    type: list
+    hint: Existing diagnoses, plus anything being assessed or on a waiting list
+    item:
+      condition: Name of the condition
+      status: diagnosed / being assessed / suspected
+      when: When diagnosed or referred, if said
+
+  - key: medications
+    label: Medications
+    group: medical
+    type: list
+    hint: Medications the child currently takes, including as-needed ones
+    item:
+      name: Medication name
+      dose: Dose with units, if said
+      when: When/how often it is taken
+
+  - key: surgeries
+    label: Surguries
+    group: medical
+    type: list
+    hint: Past operations or procedures
+    item:
+      procedure: What was done
+      when: Age or date, if said
+
+  - key: allergies
+    label: Allergies
+    group: medical
+    type: list
+    hint: Allergies. If the parent says there are none of a kind (e.g. no food allergies), don't list that.
+    item:
+      allergen: What they are allergic to
+      reaction: What happens, if said
+
+
+#---------- BEHAVIOUR ------------------------------------------
+  - key: triggers
+    label: Triggers
+    group: behaviour
+    hint: Sensory triggers, routine/enviornment changes that can cause distress or meltdowns for the child
+
+  - key: stims
+    label: Stims
+    group: behaviour
+    hint: Stims/actions that the child does to help regulate and calm down
+
+  - key: nvcs
+    label: NVCs
+    group: behaviour
+    hint: Non verbal cues the child uses to display pain, stress or express information
+
+  - key: 
+    label:
+    group: behaviour
+    hint:
+
+#---------- DEVELOPMENT ----------------------------------------
+  - key: sleep
+    label: Sleep
+    group: development
+    hint: Childs usual sleep pattern and any recent changes
+
+  - key: diet
+    label: Diet
+    group: development
+    hint: The childs eating habbits - , general appetite, restrictions/avoidance to certain foods, safe foods
+
+  - key: toilet
+    label: Toilet
+    group: development
+    hint: Can child independently go to the toilet? how often, any issues?
+
+  - key: motor_skills
+    label: Motor skills
+    group: development
+    hint: How are the childs gross and fine motor skills? any problems?
+
+  - key: 
+    label:
+    group: development
+    hint:
+#---------- SYMPTOMS -------------------------------------------
+  - key: reason_for_visit
+    label: Reason for visit
+    group: symptoms
+    hint: Summary of why the child was brought to the doctors
+
+  - key: presentation
+    label: Presentation
+    group: symptoms
+    hint: Short summary of how the problem is showing up
+
+  - key: description
+    label: Description
+    group: symptoms
+    hint: Description of symptoms the child is showing
+
+  - key: onset
+    label: Onset
+    group: symptoms
+    hint: When symptoms started
+
+  - key: severity
+    label: Severity
+    group: symptoms
+    hint: How severe the issue seems according to guardians judgement, and any of the child comments about severity
+
+  - key: pain
+    label: Pain
+    group: symptoms
+    hint: Character of the pain (sharp/dull/crampy/stingy) and where pain is located
+
+  - key: alleviating
+    label: Alleviating factors
+    group: symptoms
+    hint: what (if anything) makes it feel better
+
+  - key: aggrevating
+    label: Aggrevating characters
+    group: symptoms
+    hint: what makes it worse
